@@ -69,7 +69,7 @@
 
 // ---------- QUESTION 6 ----------
 // Create a function named 'isPrime' that returns true or false based on whether the number is prime or not.
-// Hint: Prime numbers are numbers that are divisible by any number from 2 up to the square root of the number.  0 and 1 are not prime numbers. Wikipedia has a handy list of the first 1,000 prime numbers in an article called "List of prime numbers."
+// Hint: A prime number is a whole number greater than 1 that can only be divided evenly by 1 and itself. To check whether a number is prime, you need to try dividing the number by each whole number from 2 up to the square root of the number. If none of them divide the number evenly, the number is prime. Wikipedia has a handy list of the first 1,000 prime numbers in an article called "List of prime numbers."
 // Make sure you test several prime and non prime numbers along with 0 and 1.
 
 // EXAMPLE LOG:
