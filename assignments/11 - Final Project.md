@@ -10,7 +10,7 @@ This week, you will put the finishing touches on your Final Project. Follow thes
 2. **Merge Your Work**: Confirm that all open pull requests are merged into your main branch before you submit.
 3. **Submit the Link**: Click the submission button at the bottom of this page and paste your Final Project repository URL into the project link field. It should look like `https://github.com/yourUsername/yourRepositoryName`.  
 
-Once your final project meets the rubric requirements and you have passed your course assessment (check Slack for the link sent at the start of the week), you will officially graduate from this course and be ready to advance to your next coding adventure!
+Once your final project meets the rubric requirements, your project has been deemed passing, you have 8 successful assignments or more submitted for the course, and you've taken all 10 quizzes in AirHub, you will officially graduate from this course and be ready to advance to your next coding adventure!
 
 ## Project Demo Details
 
